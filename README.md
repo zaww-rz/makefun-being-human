@@ -1,6 +1,9 @@
 # Funniest One-Line Review of Being Human
 
-[![verify](https://github.com/zaww-rz/makefun-being-human/actions/workflows/verify.yml/badge.svg)](https://github.com/zaww-rz/makefun-being-human/actions/workflows/verify.yml)
+[![make.fun](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/zaww-rz/makefun-being-human/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/zaww-rz/makefun-being-human/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+
 
 Entry for the make.fun bounty [Funniest One-Line Review of Being Human Wins](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b): a single-sentence product review of being a human, 25 words or fewer, closing with a star rating.
 
